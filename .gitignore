@@ -1,0 +1,16 @@
+﻿# Build directories
+build/
+bin/
+Debug/
+Release/
+
+# Compiled files
+*.exe
+*.o
+*.obj
+*.out
+*.dll
+*.so
+
+# IDE settings (optional, but recommended)
+.vscode/
